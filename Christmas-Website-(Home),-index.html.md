@@ -1,12 +1,11 @@
-## countdownTimer()
+## Feature Countdown calendar
 
-Function gets the user's current date and time and displays number of days, hours, minutes and seconds before December 25, 2024 00:00 (Christmas).
-To call the function reload the page.
+Once the page is uploaded the function gets the user's current date and time and displays number of days, hours, minutes, and seconds before December 25, 2024 00:00 (Christmas).
 
-## adviseOfDay()### 
 
-Function displays one from 5 advises depending on the current date. Every advise contents a picture and a text.
-To call the function reload the page.
+## Feature Christmas facts
+
+Once the page is uploaded the function displays a Christmas fact and a picture for it. By clicking the button "" a user can see another fact and a picture for it.
 
 ## Feature Get the distance to the North Pole
 Once the user clicks the button Find out the function getLocation() is called.
