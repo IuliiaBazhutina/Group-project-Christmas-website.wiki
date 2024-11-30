@@ -8,7 +8,7 @@ Once the page is uploaded the function gets the user's current date and time and
 Once the page is uploaded the function displays a Christmas fact and a picture for it. By clicking the button "Next fact" a user can see another fact and a picture for it.
 
 ## Feature Get the distance to the North Pole
-Once the user clicks the button Find out the function getLocation() is called.
+Once the user clicks the button "Find out" the function getLocation() is called.
 
 ### getLocation()
 The function checks if the geolocation is supported by the browser. If geolocation is supported by the browser the function calls the function showPosition(e) and passes the current position as a parameter.
