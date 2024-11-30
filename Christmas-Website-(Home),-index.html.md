@@ -5,7 +5,7 @@ Once the page is uploaded the function gets the user's current date and time and
 
 ## Feature Christmas facts
 
-Once the page is uploaded the function displays a Christmas fact and a picture for it. By clicking the button "" a user can see another fact and a picture for it.
+Once the page is uploaded the function displays a Christmas fact and a picture for it. By clicking the button "Next fact" a user can see another fact and a picture for it.
 
 ## Feature Get the distance to the North Pole
 Once the user clicks the button Find out the function getLocation() is called.
